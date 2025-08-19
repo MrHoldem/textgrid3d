@@ -4,7 +4,7 @@ A Python application that creates stylized text images with 3D relief effects us
 
 ## Features
 
-- Renders Russian text with linear distortion effects
+- Renders any text with linear distortion effects
 - 3D rotation controls (X, Y, Z axes)  
 - Adjustable line spacing, height, and distortion intensity
 - Canvas rotation for angled line grids
@@ -32,7 +32,7 @@ pip install -r requirements.txt
 python text_generator.py
 ```
 
-1. Enter text in Russian
+1. Enter your text
 2. Adjust parameters using sliders
 3. Click "Generate" to create image
 4. Use mouse wheel to zoom, drag to pan
